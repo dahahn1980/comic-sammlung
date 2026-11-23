@@ -1,5 +1,118 @@
 [
   {
+    "id": "ppm-9783968044347",
+    "isbn13": "9783968044347",
+    "title": "Wunderwaffen 19",
+    "subtitle": "Der Zorn der Götter",
+    "publisher": "All Verlag",
+    "authors": [
+      "Nolane",
+      "Maza"
+    ],
+    "price": 17.8,
+    "releaseDate": "2026-11-23",
+    "calendarWeek": "2026-KW48",
+    "firstSeenAt": "2026-11-23",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323413-20260701131326.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Wunderwaffen-19::323413.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783968044323",
+    "isbn13": "9783968044323",
+    "title": "Wunderwaffen 18",
+    "subtitle": "Zwischen Leben und Tod",
+    "publisher": "All Verlag",
+    "authors": [
+      "Nolane",
+      "Maza"
+    ],
+    "price": 17.8,
+    "releaseDate": "2026-11-23",
+    "calendarWeek": "2026-KW48",
+    "firstSeenAt": "2026-11-23",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323411-20260701131217.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Wunderwaffen-18::323411.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783968044095",
+    "isbn13": "9783968044095",
+    "title": "Don Lawrence 4",
+    "subtitle": "",
+    "publisher": "All Verlag",
+    "authors": [
+      "Don Lawrence"
+    ],
+    "price": 49.8,
+    "releaseDate": "2026-11-23",
+    "calendarWeek": "2026-KW48",
+    "firstSeenAt": "2026-11-23",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323388-20260701123617.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Don-Lawrence-4::323388.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783965822535",
+    "isbn13": "9783965822535",
+    "title": "Das letzte Kapitel",
+    "subtitle": "",
+    "publisher": "Schreiber & Leser",
+    "authors": [
+      "Zep"
+    ],
+    "price": 22.8,
+    "releaseDate": "2026-11-23",
+    "calendarWeek": "2026-KW48",
+    "firstSeenAt": "2026-11-23",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323293-20261026100631.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Das-letzte-Kapitel::323293.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783692581521",
+    "isbn13": "9783692581521",
+    "title": "Adventspaket: H.G. Wells",
+    "subtitle": "2 komplette Storys der Comic-Serie",
+    "publisher": "Splitter",
+    "authors": [
+      "H.G. Wells",
+      "Dobbs",
+      "Christophe Regnault"
+    ],
+    "price": 39.8,
+    "releaseDate": "2026-11-23",
+    "calendarWeek": "2026-KW48",
+    "firstSeenAt": "2026-11-23",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323625-20261008144649.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Adventspaket-H-G-Wells::323625.html",
+    "scope": "splitter",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783692581507",
+    "isbn13": "9783692581507",
+    "title": "Adventspaket: Alix Senator",
+    "subtitle": "Band 1-3 der Comic-Serie",
+    "publisher": "Splitter",
+    "authors": [
+      "Valérie Mangin",
+      "Thierry Démarez"
+    ],
+    "price": 35.0,
+    "releaseDate": "2026-11-23",
+    "calendarWeek": "2026-KW48",
+    "firstSeenAt": "2026-11-23",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323627-20261008144341.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Adventspaket-Alix-Senator::323627.html",
+    "scope": "splitter",
+    "editionType": "regular"
+  },
+  {
     "id": "ppm-9783968044262",
     "isbn13": "9783968044262",
     "title": "Yalek 9",
@@ -10,7 +123,7 @@
       "Christian Denayer"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323406-20260701130430.jpg",
@@ -29,7 +142,7 @@
       "Roberto Zaghi"
     ],
     "price": 29.0,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323143-20260601122442.jpg",
@@ -48,7 +161,7 @@
       "Philippe Tome"
     ],
     "price": 32.5,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323289-20261106133918.jpg",
@@ -67,7 +180,7 @@
       "Frank Thorne"
     ],
     "price": 29.8,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323398-20260701124906.jpg",
@@ -195,7 +308,7 @@
       "Baudoin Deville"
     ],
     "price": 17.95,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323301-20261026100704.jpg",
@@ -270,7 +383,7 @@
       "Luana Vergari"
     ],
     "price": 17.95,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323300-20261026100740.jpg",
@@ -326,7 +439,7 @@
       "Julio Ribera"
     ],
     "price": 49.0,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323141-20260601122025.jpg",
@@ -345,7 +458,7 @@
       "Jean-Charles Poupard"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323400-20260701125156.jpg",
@@ -364,7 +477,7 @@
       "Romain Hugault"
     ],
     "price": 59.0,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323579-20260930135806.jpg",
@@ -383,7 +496,7 @@
       "Romain Hugault"
     ],
     "price": 18.0,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323578-20260930135944.jpg",
@@ -402,7 +515,7 @@
       "Romain Hugault"
     ],
     "price": 59.0,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/319052-20260930135610.jpg",
@@ -421,7 +534,7 @@
       "Romain Hugault"
     ],
     "price": 18.0,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/319051-20240312104731.jpg",
@@ -515,7 +628,7 @@
       "Youri Jigounov"
     ],
     "price": 15.8,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW46",
     "firstSeenAt": "2026-11-09",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/317071-20230112131645.jpg",
@@ -533,7 +646,7 @@
       "Youri Jigounov"
     ],
     "price": 15.8,
-    "releaseDate": "2026-11-16",
+    "releaseDate": "2026-11-23",
     "calendarWeek": "2026-KW46",
     "firstSeenAt": "2026-11-09",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/315231-20210810095445.jpg",
