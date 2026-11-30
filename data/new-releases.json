@@ -1,5 +1,42 @@
 [
   {
+    "id": "ppm-9783964305336",
+    "isbn13": "9783964305336",
+    "title": "Puppenspieler",
+    "subtitle": "",
+    "publisher": "Kult Comics",
+    "authors": [
+      "Christoph M Frisch",
+      "Michael Mikolajczak"
+    ],
+    "price": 28.0,
+    "releaseDate": "2026-11-30",
+    "calendarWeek": "2026-KW49",
+    "firstSeenAt": "2026-11-30",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323776-20261020143419.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Puppenspieler::323776.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783894743321",
+    "isbn13": "9783894743321",
+    "title": "Deutsche Comicforschung 2027",
+    "subtitle": "",
+    "publisher": "comicplus+",
+    "authors": [
+      "Eckart Sackmann (Hrsg.)"
+    ],
+    "price": 49.0,
+    "releaseDate": "2026-11-30",
+    "calendarWeek": "2026-KW49",
+    "firstSeenAt": "2026-11-30",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323768-20261019134341.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Deutsche-Comicforschung-2027::323768.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
     "id": "ppm-9783968044347",
     "isbn13": "9783968044347",
     "title": "Wunderwaffen 19",
@@ -10,7 +47,7 @@
       "Maza"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW48",
     "firstSeenAt": "2026-11-23",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323413-20260701131326.jpg",
@@ -29,7 +66,7 @@
       "Maza"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW48",
     "firstSeenAt": "2026-11-23",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323411-20260701131217.jpg",
@@ -47,7 +84,7 @@
       "Don Lawrence"
     ],
     "price": 49.8,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW48",
     "firstSeenAt": "2026-11-23",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323388-20260701123617.jpg",
@@ -123,7 +160,7 @@
       "Christian Denayer"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323406-20260701130430.jpg",
@@ -142,7 +179,7 @@
       "Roberto Zaghi"
     ],
     "price": 29.0,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323143-20260601122442.jpg",
@@ -161,7 +198,7 @@
       "Philippe Tome"
     ],
     "price": 32.5,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323289-20261106133918.jpg",
@@ -180,7 +217,7 @@
       "Frank Thorne"
     ],
     "price": 29.8,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323398-20260701124906.jpg",
@@ -439,7 +476,7 @@
       "Julio Ribera"
     ],
     "price": 49.0,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323141-20260601122025.jpg",
@@ -458,7 +495,7 @@
       "Jean-Charles Poupard"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323400-20260701125156.jpg",
@@ -628,7 +665,7 @@
       "Youri Jigounov"
     ],
     "price": 15.8,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW46",
     "firstSeenAt": "2026-11-09",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/317071-20230112131645.jpg",
@@ -646,7 +683,7 @@
       "Youri Jigounov"
     ],
     "price": 15.8,
-    "releaseDate": "2026-11-23",
+    "releaseDate": "2026-11-30",
     "calendarWeek": "2026-KW46",
     "firstSeenAt": "2026-11-09",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/315231-20210810095445.jpg",
