@@ -1,5 +1,61 @@
 [
   {
+    "id": "ppm-9783964305053",
+    "isbn13": "9783964305053",
+    "title": "Schindelschwinger 1",
+    "subtitle": "",
+    "publisher": "Kult Comics",
+    "authors": [
+      "Michael Ryba",
+      "Peter-T. Schulz"
+    ],
+    "price": 39.0,
+    "releaseDate": "2026-12-07",
+    "calendarWeek": "2026-KW50",
+    "firstSeenAt": "2026-12-07",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323800-20261029101437.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Schindelschwinger-1::323800.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783964305305",
+    "isbn13": "9783964305305",
+    "title": "Holzbein, Rum & Enterhaken",
+    "subtitle": "",
+    "publisher": "Kult Comics",
+    "authors": [
+      "Jan Suski"
+    ],
+    "price": 20.0,
+    "releaseDate": "2026-12-07",
+    "calendarWeek": "2026-KW50",
+    "firstSeenAt": "2026-12-07",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323801-20261029101622.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Holzbein-Rum-Enterhaken::323801.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783964305091",
+    "isbn13": "9783964305091",
+    "title": "Der letzte Kobold 5",
+    "subtitle": "Das Waldvolk und der alte Gott",
+    "publisher": "Kult Comics",
+    "authors": [
+      "Dirk Seliger",
+      "Stefan Pede"
+    ],
+    "price": 17.0,
+    "releaseDate": "2026-12-07",
+    "calendarWeek": "2026-KW50",
+    "firstSeenAt": "2026-12-07",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323799-20261029101128.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Der-letzte-Kobold-5::323799.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
     "id": "ppm-9783964305336",
     "isbn13": "9783964305336",
     "title": "Puppenspieler",
@@ -10,7 +66,7 @@
       "Michael Mikolajczak"
     ],
     "price": 28.0,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW49",
     "firstSeenAt": "2026-11-30",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323776-20261020143419.jpg",
@@ -28,7 +84,7 @@
       "Eckart Sackmann (Hrsg.)"
     ],
     "price": 49.0,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW49",
     "firstSeenAt": "2026-11-30",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323768-20261019134341.jpg",
@@ -47,7 +103,7 @@
       "Maza"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW48",
     "firstSeenAt": "2026-11-23",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323413-20260701131326.jpg",
@@ -66,7 +122,7 @@
       "Maza"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW48",
     "firstSeenAt": "2026-11-23",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323411-20260701131217.jpg",
@@ -84,7 +140,7 @@
       "Don Lawrence"
     ],
     "price": 49.8,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW48",
     "firstSeenAt": "2026-11-23",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323388-20260701123617.jpg",
@@ -160,7 +216,7 @@
       "Christian Denayer"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323406-20260701130430.jpg",
@@ -179,7 +235,7 @@
       "Roberto Zaghi"
     ],
     "price": 29.0,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323143-20260601122442.jpg",
@@ -198,7 +254,7 @@
       "Philippe Tome"
     ],
     "price": 32.5,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323289-20261106133918.jpg",
@@ -217,7 +273,7 @@
       "Frank Thorne"
     ],
     "price": 29.8,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323398-20260701124906.jpg",
@@ -476,7 +532,7 @@
       "Julio Ribera"
     ],
     "price": 49.0,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323141-20260601122025.jpg",
@@ -495,7 +551,7 @@
       "Jean-Charles Poupard"
     ],
     "price": 17.8,
-    "releaseDate": "2026-11-30",
+    "releaseDate": "2026-12-07",
     "calendarWeek": "2026-KW47",
     "firstSeenAt": "2026-11-16",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323400-20260701125156.jpg",
