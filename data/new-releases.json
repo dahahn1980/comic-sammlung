@@ -1,5 +1,83 @@
 [
   {
+    "id": "ppm-9783964302588",
+    "isbn13": "9783964302588",
+    "title": "Sammy & Jack Gesamtausgabe 7",
+    "subtitle": "",
+    "publisher": "Kult Comics",
+    "authors": [
+      "Berck",
+      "Raoul Cauvin"
+    ],
+    "price": 39.0,
+    "releaseDate": "2026-12-15",
+    "calendarWeek": "2026-KW51",
+    "firstSeenAt": "2026-12-15",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323144-20260601122947.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Sammy-Jack-Gesamtausgabe-7::323144.html",
+    "scope": "franco-belgisch",
+    "editionType": "new-edition"
+  },
+  {
+    "id": "ppm-9783964304322",
+    "isbn13": "9783964304322",
+    "title": "Pichelsteiner Gesamtausgabe 2",
+    "subtitle": "",
+    "publisher": "Kult Comics",
+    "authors": [
+      "Rolf Kauka",
+      "Riccardo Rinaldi"
+    ],
+    "price": 55.0,
+    "releaseDate": "2026-12-15",
+    "calendarWeek": "2026-KW51",
+    "firstSeenAt": "2026-12-15",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323139-20260601121710.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Pichelsteiner-Gesamtausgabe-2::323139.html",
+    "scope": "franco-belgisch",
+    "editionType": "new-edition"
+  },
+  {
+    "id": "ppm-9783946842866",
+    "isbn13": "9783946842866",
+    "title": "Modesty Blaise 12",
+    "subtitle": "Die kompletten Comicstrips - 1976 - 1978",
+    "publisher": "Bocola",
+    "authors": [
+      "Peter O´Donnell",
+      "Enric Badia Romero"
+    ],
+    "price": 29.0,
+    "releaseDate": "2026-12-15",
+    "calendarWeek": "2026-KW51",
+    "firstSeenAt": "2026-12-15",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323619-20260902135940.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Modesty-Blaise-12::323619.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783946842859",
+    "isbn13": "9783946842859",
+    "title": "Modesty Blaise 11",
+    "subtitle": "Die kompletten Comicstrips - 1975 - 1976",
+    "publisher": "Bocola",
+    "authors": [
+      "Peter O´Donnell",
+      "Enric Badia Romero",
+      "Nick Landau",
+      "Richard Burton"
+    ],
+    "price": 29.0,
+    "releaseDate": "2026-12-15",
+    "calendarWeek": "2026-KW51",
+    "firstSeenAt": "2026-12-15",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323618-20260903132321.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Modesty-Blaise-11::323618.html",
+    "scope": "franco-belgisch",
+    "editionType": "regular"
+  },
+  {
     "id": "ppm-9783964305053",
     "isbn13": "9783964305053",
     "title": "Schindelschwinger 1",
@@ -10,7 +88,7 @@
       "Peter-T. Schulz"
     ],
     "price": 39.0,
-    "releaseDate": "2026-12-07",
+    "releaseDate": "2026-12-15",
     "calendarWeek": "2026-KW50",
     "firstSeenAt": "2026-12-07",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323800-20261029101437.jpg",
@@ -28,7 +106,7 @@
       "Jan Suski"
     ],
     "price": 20.0,
-    "releaseDate": "2026-12-07",
+    "releaseDate": "2026-12-15",
     "calendarWeek": "2026-KW50",
     "firstSeenAt": "2026-12-07",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323801-20261029101622.jpg",
@@ -47,7 +125,7 @@
       "Stefan Pede"
     ],
     "price": 17.0,
-    "releaseDate": "2026-12-07",
+    "releaseDate": "2026-12-15",
     "calendarWeek": "2026-KW50",
     "firstSeenAt": "2026-12-07",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323799-20261029101128.jpg",
@@ -66,7 +144,7 @@
       "Michael Mikolajczak"
     ],
     "price": 28.0,
-    "releaseDate": "2026-12-07",
+    "releaseDate": "2026-12-15",
     "calendarWeek": "2026-KW49",
     "firstSeenAt": "2026-11-30",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323776-20261020143419.jpg",
@@ -84,7 +162,7 @@
       "Eckart Sackmann (Hrsg.)"
     ],
     "price": 49.0,
-    "releaseDate": "2026-12-07",
+    "releaseDate": "2026-12-15",
     "calendarWeek": "2026-KW49",
     "firstSeenAt": "2026-11-30",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323768-20261019134341.jpg",
@@ -103,7 +181,7 @@
       "Maza"
     ],
     "price": 17.8,
-    "releaseDate": "2026-12-07",
+    "releaseDate": "2026-12-15",
     "calendarWeek": "2026-KW48",
     "firstSeenAt": "2026-11-23",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323413-20260701131326.jpg",
@@ -122,7 +200,7 @@
       "Maza"
     ],
     "price": 17.8,
-    "releaseDate": "2026-12-07",
+    "releaseDate": "2026-12-15",
     "calendarWeek": "2026-KW48",
     "firstSeenAt": "2026-11-23",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323411-20260701131217.jpg",
@@ -140,7 +218,7 @@
       "Don Lawrence"
     ],
     "price": 49.8,
-    "releaseDate": "2026-12-07",
+    "releaseDate": "2026-12-15",
     "calendarWeek": "2026-KW48",
     "firstSeenAt": "2026-11-23",
     "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323388-20260701123617.jpg",
