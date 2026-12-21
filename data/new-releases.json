@@ -1,5 +1,25 @@
 [
   {
+    "id": "ppm-9783956403415",
+    "isbn13": "9783956403415",
+    "title": "In der Haut eines Mannes",
+    "subtitle": "",
+    "publisher": "",
+    "authors": [
+      "Zanzim",
+      "Ulrich Pröfrock",
+      "Hubert"
+    ],
+    "price": 29.0,
+    "releaseDate": "2026-12-21",
+    "calendarWeek": "2026-KW52",
+    "firstSeenAt": "2026-12-21",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323894-20261127085548.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/In-der-Haut-eines-Mannes--323894.html",
+    "scope": "sammlungsbezug",
+    "editionType": "regular"
+  },
+  {
     "id": "ppm-9783964302588",
     "isbn13": "9783964302588",
     "title": "Sammy & Jack Gesamtausgabe 7",
