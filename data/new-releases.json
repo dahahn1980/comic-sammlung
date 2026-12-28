@@ -1,5 +1,43 @@
 [
   {
+    "id": "ppm-9783039631100",
+    "isbn13": "9783039631100",
+    "title": "I hate Fairyland 4",
+    "subtitle": "",
+    "publisher": "",
+    "authors": [
+      "Skottie Young",
+      "Brett Bean"
+    ],
+    "price": 59.5,
+    "releaseDate": "2026-12-28",
+    "calendarWeek": "2026-KW53",
+    "firstSeenAt": "2026-12-28",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323633-20260908120013.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/I-hate-Fairyland-4--323633.html",
+    "scope": "sammlungsbezug",
+    "editionType": "regular"
+  },
+  {
+    "id": "ppm-9783689501983",
+    "isbn13": "9783689501983",
+    "title": "Apex 2",
+    "subtitle": "Die Schmiede von Näcärä",
+    "publisher": "",
+    "authors": [
+      "Fred Duval",
+      "Emem"
+    ],
+    "price": 18.0,
+    "releaseDate": "2026-12-28",
+    "calendarWeek": "2026-KW53",
+    "firstSeenAt": "2026-12-28",
+    "cover": "https://data.ppm-vertrieb.de/product_images/info_images/323204-20261202135952.jpg",
+    "sourceUrl": "https://www.ppm-vertrieb.de/Apex-2--323204.html",
+    "scope": "sammlungsbezug",
+    "editionType": "regular"
+  },
+  {
     "id": "ppm-9783956403415",
     "isbn13": "9783956403415",
     "title": "In der Haut eines Mannes",
